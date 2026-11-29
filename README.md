@@ -71,6 +71,12 @@ E. **in-situ** evaluation (without downloading) · F. **seeding** of evaluations
 - Password-protected seeds are useless unless the researcher who knows their dangers personally passes on the keys; for
   now that researcher, a human, judges each request for access to dangerous data.
 
+## Security
+Seeds travel between researchers' machines, so PTorrent is engineered against privilege escalation, remote-access trojans,
+key theft and data-borne attacks; what is built and what is not is in PTorrent's
+[SECURITY.md](https://github.com/michaelrendier/PTorrent/blob/main/SECURITY.md). **Report a vulnerability or an attack
+vector found in your own work: _[report link to be added]_**; please do not open a public issue for one.
+
 ## Status (2026-11-28)
 The repository and the wiki's front page are set up. **Not built yet:** the machine-readable list itself (its file layout
 and schema, and how an app pulls and merges it) and the per-data-set wiki pages. Those come with PTorrent's users
