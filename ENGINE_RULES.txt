@@ -48,13 +48,29 @@ Standing rules that apply to every data set (Cody's, set earlier):
   need a confirmed ORCID.
 
 --------------------------------------------------------------------------------------------------------------------
-4. NOT NOW
+4. EVALUATION MODULES: HOW RESEARCHERS' CODE RUNS (Cody, 2026-11-29)
+--------------------------------------------------------------------------------------------------------------------
+The engines are written in Python 3 and defer other languages to the HOST machine; Cody does not want to deal with languages
+he does not know yet.
+- A researcher who knows Python 3 puts the code straight into the .ptorrent file.
+- A researcher who does not edits a small Python 3 SHIM (a file in a Python 3 script) that calls their own code, for example a
+  Fortran or Haskell program, with a subprocess / system call on a machine that has that toolchain. The code files to run are the
+  ones the researcher indicates.
+- The source in the .ptorrent is a historic artifact and a data set for researchers.
+- THE CODE SHIPS WITH THE SEEDS, so others can verify what was done to the data: the machinery ships with its output.
+- File formats: FITS and similar are treated in FILE mode first (the file is handed to the code as a file).
+  * Local evaluator engine: KEEPS the data after evaluation (marks it USED; section 1).
+  * In situ engine: downloads the file, applies the code, DISCARDS the file. At worst it is a garbage-collecting evaluator; at
+    best it is a single pipeline of data into and out of the evaluation (the stream goes straight into the code as it is read).
+
+--------------------------------------------------------------------------------------------------------------------
+5. NOT NOW
 --------------------------------------------------------------------------------------------------------------------
 - Image and appraisal sites (for example coin and grade data) are not being worked on now. They need the headless browser,
   which is a plugin for later (Cody, 2026-11-29).
 
 --------------------------------------------------------------------------------------------------------------------
-5. WHAT THE RED PAGES STILL DOES NOT HOLD
+6. WHAT THE RED PAGES STILL DOES NOT HOLD
 --------------------------------------------------------------------------------------------------------------------
 Evaluation results, usage statistics and who-does-what are not kept here (see README). This file records the RULES the
 engines follow, which are about data sets, not about any user's results.
