@@ -56,6 +56,10 @@ he does not know yet.
 - A researcher who does not edits a small Python 3 SHIM (a file in a Python 3 script) that calls their own code, for example a
   Fortran or Haskell program, with a subprocess / system call on a machine that has that toolchain. The code files to run are the
   ones the researcher indicates.
+- THE PYTHON HANDOFF (Cody, 2026-11-30): when data goes into external code, Python on THIS machine hands it over. The interface is
+  a written specification so that other code can be written to accept the stream: PTorrent/spec/ptorrent-handoff-v1.md (stdin/
+  stdout filter or a file path; one JSON object per line out; exit status; environment; no network; build step). A researcher
+  can declare `language: "external"` with build and run command lines and write no Python at all.
 - The source in the .ptorrent is a historic artifact and a data set for researchers.
 - THE CODE SHIPS WITH THE SEEDS, so others can verify what was done to the data: the machinery ships with its output.
 - File formats: FITS and similar are treated in FILE mode first (the file is handed to the code as a file).
