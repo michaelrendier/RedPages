@@ -1,0 +1,53 @@
+THE RED PAGES: RULES FOR THE TWO EVALUATOR ENGINES
+Recorded 2026-11-29 from Cody (Yoga Claude took it down). These are the owner's rules, stated as given. Nothing here is derived or measured.
+
+--------------------------------------------------------------------------------------------------------------------
+1. THE LOCAL EVALUATOR ENGINE
+--------------------------------------------------------------------------------------------------------------------
+- It runs when data has been DOWNLOADED to this machine.
+- The evaluation is done IN WHOLE on this machine, research-paper style (the data is here, the whole evaluation is run
+  over it, the result is a paper-grade record).
+- THE LOCAL EVALUATOR ENGINE MARKS THE DATA "USED".  (Cody: this must be stated explicitly somewhere. This is that place.)
+- "USED" means: every evaluation declared in the data set's .ptorrent has finished. That is an in-house evaluation, and
+  when it is complete the data is marked USED. (Not per file; the whole set of evaluations in the .ptorrent.)
+- Marking data USED is what makes it possible to discard the bulk data afterwards.
+- The local evaluator engine does NOT discard data automatically. Marking USED and discarding are separate: discarding
+  is a later, deliberate step (the standing rule is that nothing is deleted without the owner's say-so).
+
+--------------------------------------------------------------------------------------------------------------------
+2. THE IN SITU CRAWLING DATA EVALUATOR ENGINE
+--------------------------------------------------------------------------------------------------------------------
+- It is Cody's own invention. It needs development and testing; it is not finished design.
+- The data stays where it sits. The engine works bit by bit across it: either one download of a single piece of
+  information at a time (run a script over it, then discard the piece), or, where there is no other way, by a
+  headless browser (for example coin and grade data sets and other appraisal data sets).
+- IT DISCARDS AUTOMATICALLY: the raw piece is discarded once its reduced result has been kept. (Cody: yes, for the in
+  situ engine.)
+- It must be able to explore any NEW or USED data set for proper navigation: what is permitted, the API limits, and the
+  rest of the rules in section 3.
+- It needs no separate survey report file. The rules are implemented PER DATA SET (section 3).
+
+--------------------------------------------------------------------------------------------------------------------
+3. RULES PER DATA SET
+--------------------------------------------------------------------------------------------------------------------
+Each data set in the Red Pages carries its own rules, and both engines obey them. They live in that data set's wiki page
+(one page per data set) and are read by the app; they are not a separate report. The fields:
+- where the data set is and how to download it; emails needed for access requests;
+- indicators: private credentials needed / an API is available / robots.txt crawling is possible / an in situ
+  evaluation method exists (users may opt out of publishing evaluation and in situ scripting for proprietary work);
+- the API, its limits and requirements (rate, quota, key);
+- licence and citation requirements;
+- navigation permissions (what may be fetched, where, how fast).
+Standing rules that apply to every data set (Cody's, set earlier):
+- every outbound request carries a Mozilla user agent; public works only;
+- robots.txt is honoured;
+- a login, a paywall, a CAPTCHA or a rate limit that closes a door is a STOP: record it, do not open it;
+- the rate is set per host by the data set's rules (slow by default); a "slow down" answer is obeyed;
+- ORCID rules for seeds (see the Red Pages README): dangerous, password-protected, private and proprietary data
+  need a confirmed ORCID.
+
+--------------------------------------------------------------------------------------------------------------------
+4. WHAT THE RED PAGES STILL DOES NOT HOLD
+--------------------------------------------------------------------------------------------------------------------
+Evaluation results, usage statistics and who-does-what are not kept here (see README). This file records the RULES the
+engines follow, which are about data sets, not about any user's results.
