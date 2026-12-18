@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "RedPages"
+license: GPL-3.0-only
+repository-code: "https://github.com/michaelrendier/RedPages"
+authors:
+  - family-names: Allison
+    given-names: Cody Michael
+    alias: Michael Rendier
+    email: the.wandering.god@gmail.com
+    orcid: "https://orcid.org/0009-0007-7239-6760"
+abstract: >-
+  It is **only a list of data sets**. Every PTorrent app (console, web, Android, and the operating-system builds to come) periodically pulls it and checks and updates its own on-device store; this needs no interaction from the user. When a user points PTorrent at a data set that is not in the list yet, that data set, with its methods of navigation, is what gets added here.
